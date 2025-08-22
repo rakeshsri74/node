@@ -1,0 +1,26 @@
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  email VARCHAR(100),
+  phone VARCHAR(15)
+);
+
+node-mysql-crud-api/
+├── db.js
+├── server.js
+└── routes/
+    └── users.js
+
+mkdir node-mysql-crud-api
+cd node-mysql-crud-api
+npm init -y
+npm install express mysql2 body-parser
+
+Sample API Endpoints
+Method	URL	Description
+GET	/api/users	List all users
+GET	/api/users/:id	Get a single user
+POST	/api/users	Create new user
+PUT	/api/users/:id	Update user
+DELETE	/api/users/:id	Delete user
+
